@@ -1,4 +1,4 @@
-# 🏧 ATM Stimulator
+# 🏧 ATM Simulator
 
 A lightweight Python console application that simulates real-world ATM banking operations. This project demonstrates core programming concepts like user authentication, state management, and conditional logic.
 
@@ -12,9 +12,9 @@ A lightweight Python console application that simulates real-world ATM banking o
 * **Language:** Python 3.14
 
 ## 💻 How to Run
-1. Clone the repository or download the `ATM--Stimulator.py` file.
+1. Clone the repository or download the `ATM--Simulator.py` file.
 2. Open your terminal or command prompt.
 3. Run the following command:
    ```bash
-   python ATM--Stimulator.py
+   python ATM--Simulator.py
    ```
